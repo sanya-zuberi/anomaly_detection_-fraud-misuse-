@@ -23,7 +23,7 @@ The source is the EV charging dataset: `stations` (33 stations in 9 regions), `c
 There are no missing values in the key columns, the duration equals the end time minus the start time, and the total cost equals the price times the energy for every session, so there are no billing errors to find. There are no station coordinates, so travel distance between stations cannot be checked.
 
 Output files (in `output/`):
-- `flagged_sessions.csv`: the list of 2,945 flagged sessions with category, severity, the model that flagged it, the rules matched and the main driver
+- `flagged_sessions.csv`: the list of 2,945 flagged sessions with category, severity, the model that flagged it, the rules matched and the main driver (too large to upload)
 - `scored_sessions.csv`: every session with both anomaly scores, its flags and its category
 - `weekly_monitoring.csv` and `daily_monitoring.csv`: sessions, flags and flag rate over time, with the 3-sigma upper limit
 - `monthly_category_counts.csv`, `category_summary.csv` and `rule_summary.csv`: flags by category, and how common each rule is
