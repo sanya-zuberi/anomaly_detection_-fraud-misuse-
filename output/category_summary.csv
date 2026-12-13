@@ -1,0 +1,6 @@
+category,flagged,total_cost,share_%
+Abnormal energy or duration,977,30224.39,33.17487266553481
+Excessive repeat charging,762,19961.27,25.874363327674025
+Unusual combination (no single rule),658,20175.6,22.34295415959253
+Charger data integrity (overlapping sessions),310,6090.35,10.526315789473685
+Account sharing or credential misuse,238,5720.81,8.081494057724958

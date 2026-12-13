@@ -1,0 +1,9 @@
+rule,category,all_sessions,all_sessions_%,flagged_sessions,share_of_rule_that_is_flagged_%
+Simultaneous sessions by one customer,Account sharing or credential misuse,1521,0.5173047098196066,156,10.256410256410257
+New session at another station within 30 min,Account sharing or credential misuse,2730,0.9284956330095502,205,7.509157509157509
+Abnormal energy or power (beyond 3 SD),Abnormal energy or duration,1196,0.4067695154137077,844,70.5685618729097
+Abnormal duration (beyond 3 SD),Abnormal energy or duration,384,0.13060158354420046,288,75.0
+3+ sessions in one day,Excessive repeat charging,4902,1.667210839931434,827,16.87066503467972
+7+ sessions in 7 days,Excessive repeat charging,3997,1.3594128370473157,283,7.080310232674506
+Starts 30+ min before the previous session on the charger ended,Charger data integrity (overlapping sessions),6890,2.3433461214050553,546,7.9245283018867925
+Price beyond 3 SD,Pricing anomaly,0,0.0,0,0.0

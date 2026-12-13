@@ -1,0 +1,9 @@
+injected_anomaly,one_forest_%,two_forests_%,two_forests_plus_limits_%
+Extremely long session (3x usual),7.133333333333333,100.0,100.0
+Abnormal energy draw (1.6x usual),4.533333333333333,32.53333333333333,100.0
+Price far above normal,2.533333333333333,5.533333333333333,100.0
+Repeat charging (6 sessions in a day),82.73333333333333,100.0,100.0
+Simultaneous sessions by one customer,7.6,5.0,5.0
+Hop to another station within 10 minutes,4.933333333333334,2.1333333333333333,2.1333333333333333
+Charger overlap of 50 minutes,13.600000000000001,12.466666666666667,12.466666666666667
+Untouched 2024 sessions (false alarms),0.9400000000000001,0.9400000000000001,0.9400000000000001

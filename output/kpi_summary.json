@@ -1,0 +1,37 @@
+{
+  "sessions": 294024,
+  "flagged_sessions": 2945,
+  "flag_rate_%": 1.0,
+  "flagged_by": {
+    "Behaviour model": 1471,
+    "Session model": 1425,
+    "Hard limit": 43,
+    "Both models": 6
+  },
+  "customers_flagged": 1346,
+  "chargers_flagged": 199,
+  "high_severity": 152,
+  "categories": {
+    "Abnormal energy or duration": 977,
+    "Excessive repeat charging": 762,
+    "Unusual combination (no single rule)": 658,
+    "Charger data integrity (overlapping sessions)": 310,
+    "Account sharing or credential misuse": 238
+  },
+  "injection_detection_%": {
+    "Extremely long session (3x usual)": 100.0,
+    "Abnormal energy draw (1.6x usual)": 100.0,
+    "Price far above normal": 100.0,
+    "Repeat charging (6 sessions in a day)": 100.0,
+    "Simultaneous sessions by one customer": 5.0,
+    "Hop to another station within 10 minutes": 2.1,
+    "Charger overlap of 50 minutes": 12.5,
+    "Untouched 2024 sessions (false alarms)": 0.9
+  },
+  "seed_stability_jaccard_%": [
+    80.9,
+    82.4,
+    82.1
+  ],
+  "weeks_above_limit": 4
+}
